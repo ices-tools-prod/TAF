@@ -39,7 +39,10 @@ taf.sources <- function(type) {
   if (type == "both")
     return(c(taf.sources("data"), taf.sources("software")))
 
+  # read bib file or return null if it does not exist
   bibfile <- file.path(boot.dir(), paste0(toupper(type), ".bib"))
+  if (!file.exists(bibfile))
+    return(NULL)
   sources <- read.bib(bibfile)
 
   # check for duplicates
