@@ -64,7 +64,8 @@
 #'
 #' @export
 
-write.list <- function(x, file="", ncolumns=1, sep=" ", prefix="# ", as.is=FALSE)
+write.list <- function(x, file="", ncolumns=1, sep=" ", prefix="# ",
+                       as.is=FALSE)
 {
   # Handle the simple case of as.is = TRUE
   if(as.is)

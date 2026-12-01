@@ -1,7 +1,7 @@
 #' Clean TAF Analysis
 #'
-#' Remove boot directory and TAF directories (\verb{data}, \verb{model}, \verb{output}, and
-#' \verb{report}), possibly from a different directory.
+#' Remove boot directory and TAF directories (\verb{data}, \verb{model},
+#' \verb{output}, and \verb{report}), possibly from a different directory.
 #'
 #' @param dir directory containing TAF analysis.
 #' @param force passed to \code{\link{clean.boot}}.

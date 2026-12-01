@@ -15,8 +15,8 @@ clean.analysis(dir = ".", force = TRUE)
 No return value, called for side effects.
 }
 \description{
-Remove boot directory and TAF directories (\verb{data}, \verb{model}, \verb{output}, and
-\verb{report}), possibly from a different directory.
+Remove boot directory and TAF directories (\verb{data}, \verb{model},
+\verb{output}, and \verb{report}), possibly from a different directory.
 }
 \note{
 The \verb{model} directory may also be named \verb{method} and is cleaned in
