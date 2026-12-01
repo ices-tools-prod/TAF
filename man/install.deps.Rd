@@ -12,16 +12,10 @@ install.deps(path = ".", ...)
 \item{...}{passed to \code{install.packages}.}
 }
 \description{
-Search R scripts for packages that are required and install those that are
-not already installed. The default install location is the same as
-\code{install.packages}.
-}
-\details{
-This function also looks in the TAF boot directory for packages that are
-required by the TAF boot process, i.e., called from a boot script.
-
-In addition, it runs \code{taf.boot} on \verb{SOFTWARE.bib} to install any
-special packages that may not be available on CRAN.
+Install dependencies required in a TAF workflow that are not declared and not
+already installed. Packages used in R scripts are installed from CRAN if they
+are not declared as \verb{SOFTWARE.bib} entries and are not already
+installed.
 }
 \examples{
 \dontrun{
