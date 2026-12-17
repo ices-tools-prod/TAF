@@ -20,6 +20,8 @@
 
 * Changed draft.data() so the 'access' field is used for icesTAF workflows only.
 
+* Changes source.taf() to suppress detach messages when detach = TRUE.
+
 * Changed taf.sources() to return NULL rather than error when type equals
   "software" and SOFTWARE.bib does not exist. This helps install.deps() to run
   when SOFTWARE.bib does not exist.
